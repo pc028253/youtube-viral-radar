@@ -1,127 +1,4 @@
 {
-  "2026-12-20": {
-    "Codex": {
-      "count": 14,
-      "channel_ids": [
-        "UClYzGYx6gmntp7TVFU2AGDg",
-        "UCAUDHVNSx_rugYOmes43peA",
-        "UCCaqc5Y2KiKEph7fQvd7UhQ",
-        "UCE92uOiqod6LtYDwlgJqsug",
-        "UCuyTqd701wPfaLRJY2C_4_A",
-        "UCdoTbckiMelGtWvGMfhlkgQ",
-        "UCwvXnrOCRlhokHlJwohf2OA",
-        "UCIDgJxeV0ZqlWV6daPFrvTA",
-        "UCOzOcpGK6w8RM4bGnEI2e5g",
-        "UCoy6cTJ7Tg0dqS-DI-_REsA",
-        "UC0Qj2CZsALJRivClNuDStlA",
-        "UCEq-5I5R9dMlgD8ezeSK3zg",
-        "UCUBsfJvNpRCCjYDPWmgKcJg",
-        "UC2WmuBuFq6gL08QYG-JjXKw"
-      ]
-    },
-    "Claude Code": {
-      "count": 20,
-      "channel_ids": [
-        "UCmi4NRLhwWvNWPUh7pP66Mw",
-        "UClYzGYx6gmntp7TVFU2AGDg",
-        "UCMb9OTW1GQL7q3mUqFeYD5g",
-        "UCc14gipsBFXhRr4l9e05KfQ",
-        "UCgscS8mBsQZ5sFRkJIFWD7Q",
-        "UCzV1_WQEq_k8Q_cMR-iwM1A",
-        "UCOzOcpGK6w8RM4bGnEI2e5g",
-        "UCuyTqd701wPfaLRJY2C_4_A",
-        "UC1VZDEtGNxfQzh7EYcD2frg",
-        "UCoy6cTJ7Tg0dqS-DI-_REsA",
-        "UCgscS8mBsQZ5sFRkJIFWD7Q",
-        "UCyIhe2wP5vbbFj6DFqdCbtg",
-        "UCOzOcpGK6w8RM4bGnEI2e5g",
-        "UCjc1vfduI7BhVMXBLJLDjmA",
-        "UCkVfrGwV-iG9bSsgCbrNPxQ",
-        "UCoy6cTJ7Tg0dqS-DI-_REsA",
-        "UCgscS8mBsQZ5sFRkJIFWD7Q",
-        "UCrJrY9gMcbRL2APnFCXiuBQ",
-        "UC2ojq-nuP8ceeHqiroeKhBA",
-        "UC2WmuBuFq6gL08QYG-JjXKw"
-      ]
-    },
-    "AI Agent": {
-      "count": 17,
-      "channel_ids": [
-        "UC8IoQVn6o_8o9ZWnahv0n-Q",
-        "UC8IoQVn6o_8o9ZWnahv0n-Q",
-        "UClYzGYx6gmntp7TVFU2AGDg",
-        "UCYRwJnCWfBqFHEHrgc18FFw",
-        "UCnmnp7BCIv0EZfaduIS4qIg",
-        "UCIIcSp0vkdJLfTgElnY71YQ",
-        "UCJaoUDtouTcey5rtKJG2GRg",
-        "UCNW6J6bFBIAmvbrnE0rCPnA",
-        "UCyxcZgX1wNU-nk1yB9CvzSw",
-        "UCl2mFZoRqjw_ELax4Yisf6w",
-        "UCsqWTNmoaNPvsfeCgaD7BpQ",
-        "UCawZsQWqfGSbCI5yjkdVkTA",
-        "UCjECA8ZHP52yFjKyRW4-8Hw",
-        "UCkVfrGwV-iG9bSsgCbrNPxQ",
-        "UCmeU2DYiVy80wMBGZzEWnbw",
-        "UCgnJRGgHMZqqobC2Ftq88fQ",
-        "UCF4Wxdo3inmxP-Y59wXDsFw"
-      ]
-    },
-    "Google Gemini": {
-      "count": 16,
-      "channel_ids": [
-        "UCxowv8P5aE8qDtW5I_oNPSg",
-        "UCM7ybicRt3mmo9q8bgIMa_w",
-        "UCan0YGfNy0RVafhOehsLAEg",
-        "UCDJX9evpEXS62cf5aJyC1jg",
-        "UCEh9DGW1tP3xmYRRBeSnNmw",
-        "UCKHVXTuahhhZFhhu_SfTyWA",
-        "UCKtumk72QC3XBb_VWSMQAHg",
-        "UC2WmuBuFq6gL08QYG-JjXKw",
-        "UCIIcSp0vkdJLfTgElnY71YQ",
-        "UCNW6J6bFBIAmvbrnE0rCPnA",
-        "UCGJAcveK9o1xObmuR_bFhrA",
-        "UC2WmuBuFq6gL08QYG-JjXKw",
-        "UCYwLV1gDwzGbg7jXQ52bVnQ",
-        "UCmeU2DYiVy80wMBGZzEWnbw",
-        "UCM2u6Uvi5XBBlh5GDv4otsg",
-        "UCrp_UI8XtuYfpiqluWLD7Lw"
-      ]
-    },
-    "ChatGPT": {
-      "count": 11,
-      "channel_ids": [
-        "UCxowv8P5aE8qDtW5I_oNPSg",
-        "UCwz885u0BUcXUCr1lUmZ9Mw",
-        "UCG3YPQS6W0bHdru5vOGMj0A",
-        "UCA7uuu9sQU9fYKF686X5Onw",
-        "UCA7uuu9sQU9fYKF686X5Onw",
-        "UCA7uuu9sQU9fYKF686X5Onw",
-        "UC1PNMYKAaG-3kEcQKxe1H3A",
-        "UCRM1bQHuEB947iyaAhnkHQQ",
-        "UCXZCJLdBC09xxGZ6gcdrc6A",
-        "UCQeRaTukNYft1_6AZPACnog",
-        "UCXZCJLdBC09xxGZ6gcdrc6A"
-      ]
-    },
-    "AI one person business": {
-      "count": 3,
-      "channel_ids": [
-        "UC5fXIRj6DUaIErf_auKtTUA",
-        "UCuz4RL4QawjLA_B7_U9LciA",
-        "UCy2FPslt0LLPsIV0iukvHpQ"
-      ]
-    },
-    "AI content creator": {
-      "count": 5,
-      "channel_ids": [
-        "UCKvjyYWZnKGNZeXDTnjACYA",
-        "UC3NWmBLF8CRKivq7NKhPcOA",
-        "UCpuErYNu7Fvo1ox9C2yd3xg",
-        "UCbqxceL3lIikqOadLsXhuQQ",
-        "UCqpdVWIzEQUcbf4pAxlneOQ"
-      ]
-    }
-  },
   "2026-12-21": {
     "Codex": {
       "count": 11,
@@ -695,6 +572,126 @@
       "channel_ids": [
         "UCKvjyYWZnKGNZeXDTnjACYA",
         "UCZ4LdmceXmLTiHjpgtwJlYw",
+        "UCDHy_qf3CJ8azlfbJKEGIHw"
+      ]
+    }
+  },
+  "2026-12-26": {
+    "Codex": {
+      "count": 5,
+      "channel_ids": [
+        "UCHOE2BmP6dwpTMFoH4cXmmA",
+        "UC1fkLpXxQs5N7w4huMsgf8A",
+        "UC5g0X0IgxUswPRHhnVmA1-Q",
+        "UC6dg71dUfjsWbEHdKL7_Ztg",
+        "UC3JizzWBByz7-IpN5wm70gg"
+      ]
+    },
+    "Claude Code": {
+      "count": 18,
+      "channel_ids": [
+        "UCaKetZ2A96whiOcU0Bq1hIg",
+        "UCL_KrXfckarhvvCd8WH4m-g",
+        "UCiqYC6t9p3KhTzd7oAaOO8Q",
+        "UC5Ns-Tc7anOZdf6FWGiM25A",
+        "UC_a85mUHqsy5j0CYCgLnkEQ",
+        "UChusAok6psdzSxZFL_nEHAg",
+        "UCbXTlaQByPlMBcRmpDdEAMg",
+        "UCHnYG8F-N7mhzFrJ22iEdJg",
+        "UCuE6iwZKgGz8s6kznBRI9LQ",
+        "UCrJ9pFPDOjmKRJqehqUrpAw",
+        "UCqib7wwPwWSieuHXlIAnY3g",
+        "UCgscS8mBsQZ5sFRkJIFWD7Q",
+        "UCx6DHDTNNfbrsQbtXK03sXg",
+        "UC2WmuBuFq6gL08QYG-JjXKw",
+        "UCJIfeSCssxSC_Dhc5s7woww",
+        "UCc7hgq1vN3OT3QyoBRWZ9XQ",
+        "UC8F7X90NDmMr1mGx8897r_A",
+        "UC2WmuBuFq6gL08QYG-JjXKw"
+      ]
+    },
+    "AI Agent": {
+      "count": 23,
+      "channel_ids": [
+        "UChBD5MKYWXvExoP4213DyIA",
+        "UCfgVSeny6ISI3-qR03pP9pw",
+        "UC9lrVoQ45oQtFWCRJ92bHUw",
+        "UC3rD8YrmM2Q9UIqBP7abDIA",
+        "UCEP8PBqDwP-jnBFojiLZFCg",
+        "UC8IoQVn6o_8o9ZWnahv0n-Q",
+        "UClA78vdYrYwLFP4aWzL46xQ",
+        "UCF7tJpqRL1kVSAOk3UMfSPQ",
+        "UC83iGbaOhZR8AWNYYNzSNjg",
+        "UCKwucPzHZ7zCUIf7If-Wo1g",
+        "UCMT5Ui9vr5tHYXuXrhU3K2w",
+        "UC83iGbaOhZR8AWNYYNzSNjg",
+        "UCKjU3KzdbJE1EFcHVqXC3_g",
+        "UC16niRr50-MSBwiO3YDb3RA",
+        "UClhHB0_iXbn8Cc0x5YzcvIg",
+        "UCKWaEZ-_VweaEx1j62do_vQ",
+        "UCLTWPE7XrHEe8m_xAmNbQ-Q",
+        "UCupvZG-5ko_eiXAupbDfxWw",
+        "UCPP3etACgdUWvizcES1dJ8Q",
+        "UCMliswJ7oukCeW35GSayhRA",
+        "UCz8QaiQxApLq8sLNcszYyJw",
+        "UC-f7r46JhYv78q5pGrO6ivA",
+        "UCevXpeL8cNyAnww-NqJ4m2w"
+      ]
+    },
+    "Google Gemini": {
+      "count": 23,
+      "channel_ids": [
+        "UCDnFBvEOxYcqyqIDlWCJ3vg",
+        "UC8IoQVn6o_8o9ZWnahv0n-Q",
+        "UCgQ96zEOpL8lCs4uBpcnXZg",
+        "UC6dg71dUfjsWbEHdKL7_Ztg",
+        "UCDJX9evpEXS62cf5aJyC1jg",
+        "UCDJX9evpEXS62cf5aJyC1jg",
+        "UCxPGQVggY98U5brrB5bqSgQ",
+        "UCEqYfbjMcpsZXmeD4XGSn-A",
+        "UCOFl0wDeBMSBbK3jNJQHHFg",
+        "UCYwLV1gDwzGbg7jXQ52bVnQ",
+        "UCMqTYOPPELLgkk5TpiT_KSg",
+        "UCy5bmFFdr6-AsKA1VWrRGhg",
+        "UC6dg71dUfjsWbEHdKL7_Ztg",
+        "UCnpBg7yqNauHtlNSpOl5-cg",
+        "UC1EG67JfgUKaZ4Z_l4euycw",
+        "UCl5-lvQyfILb-l2abPk4Ntg",
+        "UC2WmuBuFq6gL08QYG-JjXKw",
+        "UCP8ZD03v57eZsWqDNy85yig",
+        "UCrp_UI8XtuYfpiqluWLD7Lw",
+        "UCIgnGlGkVRhd4qNFcEwLL4A",
+        "UCboaqA4fwGpljEKeUjO1iVQ",
+        "UCBLCvUUCiSqBCEc-TqZ9rGw",
+        "UC2WmuBuFq6gL08QYG-JjXKw"
+      ]
+    },
+    "ChatGPT": {
+      "count": 6,
+      "channel_ids": [
+        "UCTZYBpt_QMGGj6ogzmiBzlA",
+        "UC77gcx3LeP7ey5IvZT0Gyrw",
+        "UC77gcx3LeP7ey5IvZT0Gyrw",
+        "UCWUTYHjMXQMdSGEGDo5kCAg",
+        "UC16niRr50-MSBwiO3YDb3RA",
+        "UCcQTRi69dsVYHN3exePtZ1A"
+      ]
+    },
+    "AI one person business": {
+      "count": 4,
+      "channel_ids": [
+        "UCBxk7tT0N78M15C9okZ8RBw",
+        "UCVDhK9-O791XjEs7TBIueXg",
+        "UC5lAdzdRAiktBcmVG2WwaVw",
+        "UC5sGRuouCtllvIEL1q8ay0Q"
+      ]
+    },
+    "AI content creator": {
+      "count": 4,
+      "channel_ids": [
+        "UCqBHkjK_gNF1YKYkRqz3mJQ",
+        "UCUdNGNsg5Th_U3q1TS35VSw",
+        "UC3EPRPSl5sdVKhb77VmWnMA",
         "UCDHy_qf3CJ8azlfbJKEGIHw"
       ]
     }
